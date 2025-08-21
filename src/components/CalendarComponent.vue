@@ -170,7 +170,7 @@ function changeLanguage(){
 
 <template>
     <div class = "header">
-        <h1>{{ lang == "eng" ? "Welcome to the Calendar app" : "Добро пожаловать в приложение календарь" }}</h1>
+        <h1>{{ lang == "eng" ? "Welcome to the Calendar app" : "Добро пожаловать в приложение Календарь" }}</h1>
         <button v-on:click = "changeLanguage()" class = "language-switch">
                 {{ lang == "eng" ? "Переключить на русский" : "Switch to English" }}
         </button>
