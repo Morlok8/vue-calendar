@@ -1,18 +1,15 @@
 <template>
   <!--<img alt="Vue logo" src="./assets/logo.png"> -->
-  <!--<HelloWorld msg="Welcome to Your Vue.js App"/>-->
-  <CalendarComponent/>
+  <CalendarComponent passed_date="2025-08-22"/>  
 </template>
 
 <script>
-//import HelloWorld from './components/HelloWorld.vue'
 import CalendarComponent from './components/CalendarComponent.vue'
 
 
 export default {
   name: 'App',
   components: {
-    //HelloWorld
     CalendarComponent
   }
 }
