@@ -1,15 +1,19 @@
 <template>
-  <img alt="Vue logo" src="./assets/logo.png">
-  <HelloWorld msg="Welcome to Your Vue.js App"/>
+  <!--<img alt="Vue logo" src="./assets/logo.png"> -->
+  <!--<HelloWorld msg="Welcome to Your Vue.js App"/>-->
+  <CalendarComponent/>
 </template>
 
 <script>
-import HelloWorld from './components/HelloWorld.vue'
+//import HelloWorld from './components/HelloWorld.vue'
+import CalendarComponent from './components/CalendarComponent.vue'
+
 
 export default {
   name: 'App',
   components: {
-    HelloWorld
+    //HelloWorld
+    CalendarComponent
   }
 }
 </script>
